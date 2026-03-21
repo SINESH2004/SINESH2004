@@ -1,7 +1,5 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,40:1a0533,80:2d1b69,100:0f3460&height=220&section=header&text=Sinesh%20Gimshan&fontSize=62&fontColor=e2d9f3&fontAlignY=38&desc=BSc%20Financial%20Services%20Management%20%7C%20AI%20%26%20ML%20Engineer%20%7C%20Software%20Developer&descAlignY=60&descColor=9d7fe3&animation=fadeIn" />
-
 <br/>
 
 <a href="https://git.io/typing-svg">
@@ -27,23 +25,23 @@
 ## 🧬 About Me
 
 ```yaml
-name:       Sinesh Gimshan Senarathne
-education:
+Name: Sinesh Gimshan Senarathne
+Education:
   - BSc Financial Services Management (Hons) — University of Moratuwa (2024–2028)
   - Certified AI & ML Engineer (CAME)         — IJSE (2025–Present)
   - Software Engineering Foundation            — ICET (2023–2024)
   - Diploma in Psychology & Counseling         — SITC Campus (2025)
 
-achievements:
+Achievements:
   - GCE A/L: 3 As | Z-Score 2.0043 | Rank 35th (District) · 551st (Island)
   - GCE O/L: 9 As | St. Peter's College, Colombo
   - IELTS:   Overall Band 6.5 (Listening 7.5 · Reading 7.0)
 
-internship:  "Acuity Analytics — Summer Intern (Jan 2026–Present)"
-mission:     "Bridging ML & Finance — making machines understand markets"
-currently:   [ CAME Program @ IJSE, Deep Learning, NLP, LangChain, AI Agents ]
-interests:   [ Quant Finance, AI/ML Engineering, Portfolio Optimization, NLP ]
-open_to:     [ Collaborations, Research Projects, FinTech Opportunities ]
+Internship:  "Acuity Analytics — Summer Intern (Jan 2026–Present)"
+Mission:     "Bridging ML & Finance — making machines understand markets"
+Currently:   [ CAME Program @ IJSE, Deep Learning, NLP, LangChain, AI Agents ]
+Interests:   [ Quant Finance, AI/ML Engineering, Portfolio Optimization, NLP ]
+Open_to:     [ Collaborations, Research Projects, FinTech Opportunities ]
 ```
 
 ---
