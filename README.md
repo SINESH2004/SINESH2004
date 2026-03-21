@@ -27,7 +27,7 @@
 ## 🧬 About Me
 
 ```yaml
-name:       Sinesh Gimshan
+name:       Sinesh Gimshan Senarathne
 education:
   - BSc Financial Services Management (Hons) — University of Moratuwa (2024–2028)
   - Certified AI & ML Engineer (CAME)         — IJSE (2025–Present)
@@ -148,13 +148,13 @@ open_to:     [ Collaborations, Research Projects, FinTech Opportunities ]
 ## 💼 Experience
 
 ### 📊 Acuity Analytics — Summer Intern *(Jan 2026 – Present)*
-> Gaining hands-on industry experience in a data & analytics environment.
+> Gaining hands-on industry experience in a finance environment, where we value a listed company.
 
 - 🔍 Applying data analysis and financial concepts in a real-world setting
 - 📈 Bridging academic knowledge from UOM with professional practice
 - 🤝 Collaborating with professionals in a fast-paced analytics team
 
-`Data Analytics` `Finance` `Python` `Real-world Problem Solving`
+`Valuation` `Finance` `Excel` `Real-world Problem Solving`
 
 ---
 
@@ -166,7 +166,7 @@ open_to:     [ Collaborations, Research Projects, FinTech Opportunities ]
 | Module | Topics | Status |
 |---|---|---|
 | 🐍 **Python & Math Foundations** | Linear Algebra, Probability, Calculus | ✅ In Progress |
-| 📐 **Supervised & Unsupervised Learning** | Regression, Classification, K-Means, PCA | 🔄 Upcoming |
+| 📐 **Supervised & Unsupervised Learning** | Regression, Classification, K-Means, PCA | ✅ In Progress |
 | 🌲 **Advanced Ensemble Models** | XGBoost, LightGBM, CatBoost | 🔄 Upcoming |
 | 🧠 **Deep Learning & Neural Networks** | CNNs, RNNs, Computer Vision | 🔄 Upcoming |
 | 💬 **Natural Language Processing** | Transformers, BERT, GPT, Fine-tuning | 🔄 Upcoming |
@@ -203,13 +203,6 @@ ml_finance_roadmap = {
 
 ---
 
-## 🏆 GitHub Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=SINESH2004&theme=tokyonight&no-frame=true&margin-w=8&row=1&column=6" />
-</div>
-
----
 
 ## 📈 Contribution Activity
 
