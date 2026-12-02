@@ -3,7 +3,7 @@
 <br/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1200&color=9D7FE3&center=true&vCenter=true&width=750&lines=Finance+%2B+AI+%2F+ML+%3D+My+Superpower+%F0%9F%9A%80;Studying+%40+University+of+Moratuwa+%F0%9F%8F%9B%EF%B8%8F;Interning+%40+Acuity+Analytics+%F0%9F%93%8A;Engineering+Intelligence+with+CAME+%40+IJSE+%F0%9F%A4%96;Connecting+ML+with+Finance+%F0%9F%93%88;9As+at+O%2FLs+%7C+3As+at+A%2FLs+%7C+Z-Score+2.0043+%F0%9F%8E%AF" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1200&color=9D7FE3&center=true&vCenter=true&width=750&lines=Finance+%2B+AI+%2F+ML+%3D+My+Superpower+%F0%9F%9A%80;Studying+%40+University+of+Moratuwa+%F0%9F%8F%9B%EF%B8%8F;Summer+Interned+%40+Acuity+Analytics+%F0%9F%93%8A;Engineering+Intelligence+with+CAME+%40+IJSE+%F0%9F%A4%96;Connecting+ML+with+Finance+%F0%9F%93%88;9As+at+O%2FLs+%7C+3As+at+A%2FLs+%7C+Z-Score+2.0043+%F0%9F%8E%AF" alt="Typing SVG" />
 </a>
 
 <br/><br/>
